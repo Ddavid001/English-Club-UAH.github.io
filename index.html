@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Club | Universidad Alejandro de Humboldt</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <header class="academic-header">
+        <div class="university-brand">
+            <div class="university-logo">
+                <img src="https://i.pinimg.com/736x/34/c4/1b/34c41bacae631275be93180301c52e40.jpg" alt="UAH Logo">
+            </div>
+            <div class="brand-text">
+                <h1 data-i18n="header.title">English Club</h1>
+                <p data-i18n="header.subtitle">Universidad Alejandro de Humboldt</p>
+            </div>
+        </div>
+        
+        <nav class="nav-menu">
+            <a href="#inicio" data-i18n="menu.home">Inicio</a>
+            <a href="#nosotros" data-i18n="menu.about">Nosotros</a>
+            <a href="#actividades" data-i18n="menu.activities">Actividades</a>
+            <a href="#galeria" data-i18n="menu.gallery">Galería</a>
+            <a href="#calendario" data-i18n="menu.schedule">Calendario</a>
+            <a href="#contacto" data-i18n="menu.contact">Contacto</a>
+            
+            <div class="language-switcher">
+                <button class="language-btn active" data-lang="es">ES</button>
+                <button class="language-btn" data-lang="en">EN</button>
+            </div>
+        </nav>
+        
+        <button class="mobile-menu-btn" aria-label="Menú móvil">
+            <i class="fas fa-bars"></i>
+        </button>
+    </header>
+    
+    <nav class="mobile-nav">
+        <div class="mobile-nav-menu">
+            <a href="#inicio" data-i18n="menu.home">Inicio</a>
+            <a href="#nosotros" data-i18n="menu.about">Nosotros</a>
+            <a href="#actividades" data-i18n="menu.activities">Actividades</a>
+            <a href="#galeria" data-i18n="menu.gallery">Galería</a>
+            <a href="#calendario" data-i18n="menu.schedule">Calendario</a>
+            <a href="#contacto" data-i18n="menu.contact">Contacto</a>
+        </div>
+        <div class="mobile-language-switcher">
+            <button class="mobile-language-btn active" data-lang="es">ES</button>
+            <button class="mobile-language-btn" data-lang="en">EN</button>
+        </div>
+    </nav>
+
+    <section class="hero-section" id="inicio">
+        <div class="bubbles" id="bubbles-container"></div>
+        <div class="hero-content">
+            <h1 class="hero-title" data-i18n="hero.title">English Club</h1>
+            <h2 class="hero-subtitle" data-i18n="hero.subtitle">Don't be afraid to fail. Be afraid not to try</h2>
+            <p class="hero-description" data-i18n="hero.description">Un espacio académico donde estudiantes de la Universidad Alejandro de Humboldt practican, perfeccionan y dominan el inglés a través de actividades culturales y académicas dinámicas con premios para los ganadores.</p>
+            <div class="btn-container">
+                <a href="#calendario" class="btn" data-i18n="hero.btn1">Próximas Sesiones</a>
+                <a href="#nosotros" class="btn btn-outline" data-i18n="hero.btn2">Conoce más</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="content-section" id="nosotros">
+        <h2 class="section-title" data-i18n="about.title">Sobre Nuestro Club</h2>
+        
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3 data-i18n="about.card1.title">Quiénes Somos</h3>
+                <p data-i18n="about.card1.content">Somos una comunidad académica de estudiantes comprometidos con la excelencia en el aprendizaje del inglés. Nuestro club reúne a estudiantes de todas las facultades con un objetivo común: dominar el idioma inglés.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+                <h3 data-i18n="about.card2.title">Nuestra Misión</h3>
+                <p data-i18n="about.card2.content">Promover la excelencia en el aprendizaje del inglés a través de actividades académicas, culturales y profesionales que complementen la formación universitaria y preparen a nuestros miembros para desafíos globales.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-chalkboard-teacher"></i>
+                </div>
+                <h3 data-i18n="about.card3.title">Metodología</h3>
+                <p data-i18n="about.card3.content">Combinamos enfoques académicos con prácticas innovadoras: debates formales e informales, presentaciones académicas, club de lectura y simulaciones profesionales para desarrollar competencias lingüísticas integrales.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonial-section">
+        <div class="testimonial-container">
+            <div class="testimonial-content" data-i18n="testimonial.content">
+                Pon en práctica tu inglés, divirtiéndote y haciendo nuevos amigos
+            </div>
+            <div class="testimonial-author" data-i18n="testimonial.author">Fernando Silva Trejo y Reycer Pimentel</div>
+            <div class="testimonial-role" data-i18n="testimonial.role">Fundadores del Club</div>
+        </div>
+    </section>
+
+    <section class="content-section" id="actividades">
+        <h2 class="section-title" data-i18n="activities.title">Nuestras Actividades</h2>
+        
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-comments"></i>
+                </div>
+                <h3 data-i18n="activities.card1.title">Debates Académicos</h3>
+                <p data-i18n="activities.card1.content">Sesiones dinámicas donde discutimos temas de actualidad global, desarrollando habilidades de argumentación y pensamiento crítico en inglés con premios para los mejores debatientes.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-book-reader"></i>
+                </div>
+                <h3 data-i18n="activities.card2.title">Club de Lectura</h3>
+                <p data-i18n="activities.card2.content">Analizamos obras literarias y académicas en inglés, mejorando comprensión lectora y vocabulario especializado con sesiones interactivas.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-microphone-alt"></i>
+                </div>
+                <h3 data-i18n="activities.card3.title">Sesiones de Conversación</h3>
+                <p data-i18n="activities.card3.content">Preparamos y presentamos investigaciones y proyectos en inglés, simulando conferencias académicas internacionales con juegos y actividades dinámicas.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-trophy"></i>
+                </div>
+                <h3 data-i18n="activities.card4.title">Competiciones Lingüísticas</h3>
+                <p data-i18n="activities.card4.content">Desafíos y juegos en inglés donde los participantes demuestran sus habilidades para ganar premios y reconocimientos especiales.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="gallery-section" id="galeria">
+        <h2 class="section-title" data-i18n="gallery.title">Galería de Actividades</h2>
+        
+        <div class="gallery-grid">
+            <div class="gallery-item" data-index="0">
+                <img src="https://i.pinimg.com/736x/ca/f3/a4/caf3a426907da1516c2ef5ac821af415.jpg" alt="Actividad del English Club 1" loading="lazy">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-index="1">
+                <img src="https://i.pinimg.com/736x/fe/37/75/fe37750918e2ef2da277bc5fa43495dc.jpg" alt="Actividad del English Club 2" loading="lazy">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-index="2">
+                <img src="https://i.pinimg.com/736x/69/28/82/6928823a3901c65ae2bbc14b64513799.jpg" alt="Actividad del English Club 3" loading="lazy">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-index="3">
+                <img src="https://i.pinimg.com/736x/52/e3/08/52e3085d86b3ba10af91533717eb1d9d.jpg" alt="Actividad del English Club 4" loading="lazy">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-index="4">
+                <img src="https://i.pinimg.com/736x/84/61/4a/84614aa7f0304941bf929e5a37f2dc29.jpg" alt="Actividad del English Club 5" loading="lazy">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+            
+            <div class="gallery-item" data-index="5">
+                <img src="https://i.pinimg.com/736x/ba/fa/de/bafade9a58704be73513c81f27611b95.jpg" alt="Actividad del English Club 6" loading="lazy">
+                <div class="gallery-overlay">
+                    <i class="fas fa-search-plus"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="gallery-modal" id="galleryModal">
+        <button class="modal-close" aria-label="Cerrar modal">
+            <i class="fas fa-times"></i>
+        </button>
+        <button class="modal-prev" aria-label="Imagen anterior">
+            <i class="fas fa-chevron-left"></i>
+        </button>
+        <button class="modal-next" aria-label="Imagen siguiente">
+            <i class="fas fa-chevron-right"></i>
+        </button>
+        <div class="modal-content">
+            <img src="" alt="Imagen de la galería" id="modalImage">
+        </div>
+    </div>
+
+    <section class="schedule-section" id="calendario">
+        <div class="schedule-info">
+            <h3 data-i18n="schedule.info.title">Horario Regular de Reuniones</h3>
+            <p><span class="schedule-highlight" data-i18n="schedule.info.days">Martes y Jueves</span> | <span data-i18n="schedule.info.time">12:30 PM - 2:00 PM</span></p>
+            <p data-i18n="schedule.info.description">Actividades dinámicas con premios para los participantes destacados</p>
+        </div>
+        
+        <h2 class="section-title" data-i18n="schedule.title">Próximas Sesiones</h2>
+        
+        <div class="schedule-container">
+            <div class="schedule-item">
+                <div class="schedule-date" data-i18n="schedule.item1.date">Martes</div>
+                <div class="schedule-details">
+                    <h4 data-i18n="schedule.item1.title">Debate Dinámico: Innovación Tecnológica</h4>
+                    <p data-i18n="schedule.item1.time">12:30 - 14:00</p>
+                    <div class="schedule-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span data-i18n="schedule.item1.location">Piso 6, Torre de Ingeniería</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="schedule-item">
+                <div class="schedule-date" data-i18n="schedule.item2.date">Jueves</div>
+                <div class="schedule-details">
+                    <h4 data-i18n="schedule.item2.title">Sesión de Conversación: Cultura Global</h4>
+                    <p data-i18n="schedule.item2.time">12:30 - 14:00</p>
+                    <div class="schedule-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span data-i18n="schedule.item2.location">Piso 6, Torre de Ingeniería</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="schedule-item">
+                <div class="schedule-date" data-i18n="schedule.item3.date">Martes</div>
+                <div class="schedule-details">
+                    <h4 data-i18n="schedule.item3.title">Taller de Pronunciación con Premios</h4>
+                    <p data-i18n="schedule.item3.time">12:30 - 14:00</p>
+                    <div class="schedule-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <span data-i18n="schedule.item3.location">Piso 6, Torre de Ingeniería</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="academic-footer" id="contacto">
+        <div class="footer-content">
+            <div class="footer-column">
+                <h3 data-i18n="footer.title">English Club</h3>
+                <p data-i18n="footer.subtitle">Universidad Alejandro de Humboldt</p>
+                <p data-i18n="footer.program">Programa de Desarrollo de Competencias Lingüísticas</p>
+                <div class="social-icons">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-column">
+                <h3 data-i18n="footer.contact">Contacto</h3>
+                <ul class="footer-links">
+                    <li><a href="tel:+584128021075"><i class="fas fa-phone"></i> <span data-i18n="footer.phone">+58 412 802 1075</span></a></li>
+                    <li><a href="#"><i class="fas fa-map-marker-alt"></i> <span data-i18n="footer.address">Piso 6, Torre de Ingeniería</span></a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-column">
+                <h3 data-i18n="footer.quicklinks">Enlaces Rápidos</h3>
+                <ul class="footer-links">
+                    <li><a href="#inicio"><i class="fas fa-chevron-right"></i> <span data-i18n="menu.home">Inicio</span></a></li>
+                    <li><a href="#nosotros"><i class="fas fa-chevron-right"></i> <span data-i18n="menu.about">Sobre Nosotros</span></a></li>
+                    <li><a href="#actividades"><i class="fas fa-chevron-right"></i> <span data-i18n="menu.activities">Actividades</span></a></li>
+                    <li><a href="#calendario"><i class="fas fa-chevron-right"></i> <span data-i18n="menu.schedule">Calendario</span></a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="copyright">
+            &copy; <span data-i18n="footer.copyright">2025 English Club - Universidad Alejandro de Humboldt. Todos los derechos reservados.</span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
